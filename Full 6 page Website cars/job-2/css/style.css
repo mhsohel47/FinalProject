@@ -1,0 +1,19 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+
+.banner img{
+    height: 100vh;
+}
+.zoom{
+    overflow: hidden;
+}
+.zoom img{
+ transition: transform 0.5s ease;
+}
+.zoom img:hover{
+    transform: scale(1.3);
+}
